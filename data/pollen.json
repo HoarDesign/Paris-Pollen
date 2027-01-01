@@ -1,20 +1,9 @@
 {
   "commune": "Paris",
   "code_zone": "75056",
-  "updated": "2026-12-31T18:50+00:00",
+  "updated": "2027-01-01T18:53+00:00",
   "source": "Atmo France / Airparif — indice pollen communal (ODbL)",
   "days": [
-    {
-      "date": "2026-12-31",
-      "taxa": {
-        "Aulne": 1,
-        "Bouleau": 1,
-        "Olivier": 1,
-        "Graminées": 1,
-        "Armoise": 1,
-        "Ambroisie": 1
-      }
-    },
     {
       "date": "2027-01-01",
       "taxa": {
@@ -28,6 +17,17 @@
     },
     {
       "date": "2027-01-02",
+      "taxa": {
+        "Aulne": 1,
+        "Bouleau": 1,
+        "Olivier": 1,
+        "Graminées": 1,
+        "Armoise": 1,
+        "Ambroisie": 1
+      }
+    },
+    {
+      "date": "2027-01-03",
       "taxa": {
         "Aulne": 1,
         "Bouleau": 1,
